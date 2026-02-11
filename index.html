@@ -6,7 +6,7 @@
     <title>Nebula SMP</title>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Roboto&display=swap" rel="stylesheet">
     <style>
-        /* Grundstyles */
+        /* ------------------ Grundstyles ------------------ */
         body, html {
             margin: 0;
             padding: 0;
@@ -14,14 +14,34 @@
             color: white;
             height: 100%;
             overflow-x: hidden;
-            background: radial-gradient(circle at top, #2b006b, #0f172a);
-            animation: backgroundShift 20s ease infinite;
+            background: #0f172a;
         }
 
-        @keyframes backgroundShift {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
+        /* ------------------ Animierter Sternenhimmel ------------------ */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://i.ibb.co/9G6rRgh/stars.png') repeat;
+            z-index: -2;
+            animation: starMove 60s linear infinite;
+        }
+
+        @keyframes starMove {
+            from { background-position: 0 0; }
+            to { background-position: -10000px 0; }
+        }
+
+        body::after {
+            content: "";
+            position: fixed;
+            top:0; left:0;
+            width:100%; height:100%;
+            background: radial-gradient(circle at top, rgba(128,0,255,0.1), rgba(15,23,42,0.9));
+            z-index: -1;
         }
 
         header {
@@ -49,6 +69,7 @@
             padding: 20px;
         }
 
+        /* ------------------ YouTube Button ------------------ */
         .youtube-button {
             display: inline-block;
             margin: 25px 0;
@@ -68,6 +89,7 @@
             box-shadow: 0 0 25px #c084fc, 0 0 50px #9333ea;
         }
 
+        /* ------------------ Regeln ------------------ */
         .rules {
             background: rgba(30, 20, 60, 0.85);
             padding: 30px;
@@ -95,6 +117,28 @@
             line-height: 1.6;
         }
 
+        /* ------------------ Owner-Team ------------------ */
+        .owners {
+            margin-top: 40px;
+            background: rgba(50, 20, 80, 0.7);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(160, 50, 250, 0.5);
+            text-align: center;
+        }
+
+        .owners h3 {
+            margin-bottom: 10px;
+            color: #f0abfc;
+        }
+
+        .owners p {
+            font-weight: bold;
+            color: #e0caff;
+            margin: 5px 0;
+        }
+
+        /* ------------------ Footer ------------------ */
         footer {
             text-align: center;
             padding: 20px;
@@ -102,11 +146,12 @@
             font-size: 14px;
         }
 
-        /* Responsive */
+        /* ------------------ Responsive ------------------ */
         @media (max-width: 600px) {
             h1 { font-size: 2em; }
             .youtube-button { font-size: 16px; padding: 12px 20px; }
         }
+
     </style>
 </head>
 <body>
@@ -151,6 +196,12 @@
 
         <h3>Ziel</h3>
         <p>Nebula SMP soll ein freundlicher Ort sein, an dem jeder willkommen ist.<br><b>Respekt + Spaß = eine starke Community</b></p>
+    </div>
+
+    <div class="owners">
+        <h3>Owner Team</h3>
+        <p>Payex</p>
+        <p>Pixel HD</p>
     </div>
 
 </div>
