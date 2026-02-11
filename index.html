@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nebula SMP</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Roboto&display=swap" rel="stylesheet">
+    <style>
+        /* Grundstyles */
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto', sans-serif;
+            color: white;
+            height: 100%;
+            overflow-x: hidden;
+            background: radial-gradient(circle at top, #2b006b, #0f172a);
+            animation: backgroundShift 20s ease infinite;
+        }
+
+        @keyframes backgroundShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px 30px 20px;
+        }
+
+        h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 3em;
+            background: linear-gradient(90deg, #a855f7, #9333ea, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #9333ea, 0 0 20px #a855f7; }
+            to { text-shadow: 0 0 20px #c084fc, 0 0 40px #a855f7; }
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .youtube-button {
+            display: inline-block;
+            margin: 25px 0;
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            background: linear-gradient(90deg, #a855f7, #9333ea);
+            box-shadow: 0 0 15px #a855f7, 0 0 30px #9333ea;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .youtube-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px #c084fc, 0 0 50px #9333ea;
+        }
+
+        .rules {
+            background: rgba(30, 20, 60, 0.85);
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 50px;
+            box-shadow: 0 0 30px rgba(160, 50, 250, 0.5);
+            animation: fadeIn 1.5s ease forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+
+        h2, h3 {
+            color: #c084fc;
+        }
+
+        h2 {
+            border-bottom: 2px solid #9333ea;
+            padding-bottom: 5px;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #111827;
+            font-size: 14px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            h1 { font-size: 2em; }
+            .youtube-button { font-size: 16px; padding: 12px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Nebula SMP</h1>
+    <p>Offizielle Community Website</p>
+</header>
+
+<div class="container">
+
+    <a class="youtube-button" href="https://www.youtube.com/@PAyEXXX" target="_blank">
+        🎥 Meinen YouTube Kanal besuchen
+    </a>
+
+    <div class="rules">
+        <h2>Nebula – Regeln</h2>
+        <p>Willkommen auf dem offiziellen NebulaSMP Discord! Bitte halte dich an diese Regeln, damit die Community freundlich und sicher bleibt.</p>
+
+        <h3>Grundregeln</h3>
+        <p>
+        1. <b>Respekt</b> – Sei freundlich, keine Beleidigungen, kein Mobbing, keine Diskriminierung.<br>
+        2. <b>Kein Spam</b> – Keine übermäßigen Nachrichten, Emojis oder Pings.<br>
+        3. <b>Sprache</b> – Hauptsprache ist Deutsch (Englisch ist erlaubt).<br>
+        4. <b>Sicher bleiben</b> – Keine NSFW-, Gewalt- oder extremistischen Inhalte.
+        </p>
+
+        <h3>Verhalten im Chat & Voice</h3>
+        <p>
+        5. <b>Fair bleiben</b> – Kein Trolling oder absichtliches Stören.<br>
+        6. <b>Voice-Chat</b> – Kein Schreien, Störgeräusche oder nervige Soundboards.<br>
+        7. <b>Kanäle korrekt nutzen</b> – Poste Inhalte im richtigen Bereich.<br>
+        8. <b>Keine Werbung</b> – Werbung oder Serverlinks nur mit Erlaubnis des Teams.
+        </p>
+
+        <h3>Moderation & Support</h3>
+        <p>
+        9. <b>Team-Ansagen</b> – Folge den Anweisungen von Moderatoren und Admins.<br>
+        10. <b>Probleme melden</b> – Nutze den Support-Channel oder schreibe das Team an.<br>
+        11. <b>Konsequenzen</b> – Regelverstöße können Verwarnungen, Kicks oder Banns zur Folge haben.
+        </p>
+
+        <h3>Ziel</h3>
+        <p>Nebula SMP soll ein freundlicher Ort sein, an dem jeder willkommen ist.<br><b>Respekt + Spaß = eine starke Community</b></p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Nebula SMP | Community Website
+</footer>
+
+</body>
+</html>
+
